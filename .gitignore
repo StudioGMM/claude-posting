@@ -1,0 +1,23 @@
+# 바이너리
+claude-posting
+POSTING
+
+# 데이터
+drafts/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# 로그
+*.log
+
+# PID
+*.pid
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/

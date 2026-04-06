@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.claude.posting</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <!-- 실행 바이너리 경로: 환경에 맞게 수정하세요 -->
+        <string>/path/to/claude-posting/claude-posting</string>
+    </array>
+
+    <key>RunAtLoad</key>
+    <true/>
+
+    <key>KeepAlive</key>
+    <false/>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>SLIM_PHOTOS_DIR</key>
+        <string>/path/to/photos-slim</string>
+        <key>PHOTO_DB_PATH</key>
+        <string>/path/to/photos.db</string>
+        <key>POSTING_DATA_DIR</key>
+        <string>/path/to/claude-posting</string>
+        <key>POSTING_LOG_DIR</key>
+        <string>/path/to/claude-posting</string>
+        <key>KW_API_URL</key>
+        <string>http://localhost:7751</string>
+        <key>NOTION_API_TOKEN</key>
+        <string>YOUR_NOTION_TOKEN</string>
+        <key>NOTION_CONTENT_DB_ID</key>
+        <string>YOUR_NOTION_DB_ID</string>
+    </dict>
+
+    <key>StandardOutPath</key>
+    <string>/tmp/claude-posting.out</string>
+    <key>StandardErrorPath</key>
+    <string>/tmp/claude-posting.err</string>
+</dict>
+</plist>
